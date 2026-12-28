@@ -84,3 +84,18 @@ C.-A. Brust, T. Sonnekalb, and B. Gruner, “ROMEO: A Binary Vulnerability Detec
 - 스틸리언, CISC-W 2026 발표
 - Juliet 코드의 주석·클래스명·함수명·파일명과 같은 표면 단서가 LLM 판단에 미치는 영향을 분석한 연구
 
+"HiddenCPG: Large-Scale Vulnerable Clone Detection Using Subgraph Isomorphism of Code Property Graphs"
+ - 서브 그래프 매칭 엔진 활용
+
+"Finding Security Vulnerabilities in Java Applications with Static Analysis"
+ - taint analysis기반 Java 소스 취약점 탐지 방법에 관한 고전 논문
+ 
+"GPTScan: Detecting Logic Vulnerabilities in Smart Contracts by Combining GPT with Program Analysis"
+ - GPT와 SAST를 조합해서 스마트 계약(블록체인 응용 프로그램)의 취약점을 찾는 방법
+
+"Modeling and Discovering Vulnerabilities with Code Property Graphs"
+ - CPG, Code Property Graph
+ - joern spec: https://cpg.joern.io/
+ - joern : https://github.com/joernio/joern/
+ - https://github.com/ShiftLeftSecurity/codepropertygraph
+
