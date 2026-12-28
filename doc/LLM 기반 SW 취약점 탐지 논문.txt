@@ -1,3 +1,22 @@
+[TODO]
+1. 지금까지 만든 SW 취약점 탐지 프레임워크를 패키징 하기
+  - 누구나 사용하기 쉽고, 수정하기 쉽게 
+  - 웹 인터페이스 만들기 (특히, 개발자가 취약점 판단을 검증하기 쉽게)
+
+2. 실제 프로젝트에 적용하여 실험하기 
+  - 기존 연구 방법(baseline) 찾기
+  - 기존 연구 방법에서 사용한 벤치마크에 적용하여 탐지 성능 비교
+
+3. 취약점 판단을 자동으로 검증하는 방법
+  - 테스팅, 퍼징, 자동 poc 생성 등 
+  - 기존 연구에서 (예: AIxcc) 어떻게 하는지, SOTA 기술
+
+4. 바이너리에 대한 SW 취약점 탐지 방법 
+  - 기존 연구 조사 
+
+5. 기존 SW 취약점 탐지 방법을 우회하는 공격 방법 
+  - 우회 공격 방법에 관한 연구 조사  
+
 [LLM 기반 SW 취약점 탐지 논문]
 
 Ding et al., “Vulnerability Detection with Code Language Models,” 2025.  
@@ -50,6 +69,9 @@ Yunpeng Xiong, Ting Zhang, “Sifting the Noise: A Comparative Study of LLM Agen
 
 C.-A. Brust, T. Sonnekalb, and B. Gruner, “ROMEO: A Binary Vulnerability Detection Dataset for Exploring Juliet Through the Lens of Assembly Language.”  
 - Computers & Security, Vol. 128, Article 103165, 2023.    
+
+"ByCoBERT: Java Bytecode Pretrained 모델 기반 보안 취약점 예측 기법"
+- 정보과학회 논문지 2026년 11월
 
 “파생 프로젝트 취약점 탐지를 위한 다중 시드 풀 퍼저.”  
 - 세옥 & 상권
