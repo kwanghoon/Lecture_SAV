@@ -43,9 +43,6 @@ LLMxCPG: Context-Aware Vulnerability Detection Through Code Property Graph-Guide
 - USENIX Security 2025
 - https://www.usenix.org/system/files/usenixsecurity25-lekssays.pdf   
 
-Vulnerability Detection with LLM-Aided Program Slicing.
-- https://noperator.dev/posts/slice/  
-
 ATLANTIS: AI-driven Threat Localization, Analysis, and Triage Intelligence System.
  - arXiv:2509.14589  
 
